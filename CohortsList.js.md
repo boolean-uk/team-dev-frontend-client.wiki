@@ -1,12 +1,15 @@
 Welcome to the team-dev-frontend-client wiki!
 # How to use the component `CohortsList`
 
-Import the component - Be aware that you may need to replace this navigation path!
+### Import the component
+Be aware that you may need to replace this navigation path!
 ```js
 import CohortsList from '../../cohortsList/CohortsList.js'
 ```
+_that is a relative path! will very likely be different on yours_
 
-Render the component giving it some props
+### Render the component
+The component receives some props. See `Table of props`
 ```jsx
 <CohortsList 
    renderHeader={Boolean}
@@ -14,7 +17,7 @@ Render the component giving it some props
 />
 ```
 
-## Table of Props
+### Table of Props
 | Props | Description |
 | ----------- | ----------- |
 | renderHeader | h2 "`Cohorts`" if true, `null` if false |
