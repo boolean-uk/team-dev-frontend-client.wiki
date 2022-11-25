@@ -1,12 +1,14 @@
 # How to use the component `TeachersList`
 
-### Import the component - Be aware that you may need to replace this navigation path!
+### Import the component
+- Be aware that you may need to replace this navigation path!
 ```js
 import TeachersList from '../../teachersList/TeachersLst.js'
 ```
 _that is the relative path ok_
 
-### Render the component giving it some props
+### Render the component 
+It must receive some props. See table
 ```jsx
 <TeachersList 
    renderHeader={Boolean}
