@@ -1,1 +1,5 @@
-Welcome to the team-dev-frontend-client wiki!
+# Reusable components:
+- CohortsList
+- TeachersList
+***
+# Don't forget to add your documentation! ✌️
