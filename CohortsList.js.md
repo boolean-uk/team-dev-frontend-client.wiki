@@ -14,8 +14,14 @@ Render the component giving it some props
 />
 ```
 
-The `renderHeader` will either render _Cohorts_ as its title, or render nothing as a Header
-The `renderAddButton` will either render _Add Cohort_ button or not.
+## Table of Props
+| Props | Description |
+| ----------- | ----------- |
+| renderHeader | h2 "`Cohorts`" if true, `null` if false |
+| renderAddButton | button "`Add Cohort`" that open a Popup screen |
+
+
+The `renderHeader` will either render _Cohorts_ as its title, or render nothing as a Header. The `renderAddButton` will either render _Add Cohort_ button or not.
 
 Easy huh?
 
