@@ -18,14 +18,9 @@ import TeachersList from '../../teachersList/TeachersLst.js'
 | ----------- | ----------- |
 | renderHeader | h2 "`Teachers`" if true, `null` if false |
 
-The `renderHeader` will either render _Cohorts_ as its title, or render nothing as a Header
-The `renderAddButton` will either render _Add Cohort_ button or not.
-
-
-
+The `renderHeader` will either render _Teachers_ as its title, or render nothing as a Header
 
 Easy huh? 🧙‍♂️
 
-
 ### Where to find the `.js` file
-> team-dev-frontend-client > src > components > cohortsList
+> team-dev-frontend-client > src > components > teachersList
