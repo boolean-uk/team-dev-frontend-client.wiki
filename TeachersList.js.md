@@ -4,12 +4,12 @@
 ```js
 import TeachersList from '../../teachersList/TeachersLst.js'
 ```
+_that is the relative path ok_
 
 ### Render the component giving it some props
 ```jsx
-<CohortsList 
+<TeachersList 
    renderHeader={Boolean}
-   renderAddButton={Boolean}
 />
 ```
 
