@@ -3,6 +3,9 @@ The App currently has the `Material Symbols` from [Google](https://fonts.google.
 ### Add into the jsx
 - If creating an Icon, use the `<span>` HTML element to add the icon
 - Assign the `className` to be _"material-symbols-outlined"_, it is quite big, but it is what it is 😁
+```
+material-symbols-outlined
+```
 - Within the element, add the `Icon name`. Check list of icons [here](https://fonts.google.com/icons).
 ```jsx
 <span className="material-symbols-outlined">settings</span>
