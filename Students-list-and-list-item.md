@@ -17,7 +17,7 @@ students={students}
       renderAllbtn={Boolean}
     />
 
-if asStudent === true <h1>My cohort</h1>  else  <h1>Students</h1>
+if asStudent === true <h1> My cohort </h1>  else  <h1> Students </h1>
 
 if renderAddBtn === true will render teacher nav with add button and more button
    
