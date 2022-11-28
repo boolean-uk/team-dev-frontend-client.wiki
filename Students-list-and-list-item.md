@@ -13,7 +13,7 @@ students={students}
       cohortId={parseInt(urlParams.id)} (const urlParams = useParams())
       renderAddBtn={Boolean}
       asStudent={Boolean}
-      renderInfo={'full'}
+      renderInfo={false, 'full'}
       renderAllbtn={Boolean}
     />
 
