@@ -11,16 +11,16 @@ _that is the relative path ok_
 It must receive some props. See table
 ```jsx
 <TeachersList 
-   renderHeader={Boolean}
+   renderHeading={Boolean}
 />
 ```
 
 ### Table of Props
 | Props | Description |
 | ----------- | ----------- |
-| renderHeader | h2 "`Teachers`" if true, `null` if false |
+| renderHeading | h2 "`Teachers`" if true, `null` if false |
 
-The `renderHeader` will either render _Teachers_ as its title, or render nothing as a Header
+The `renderHeading` will either render _Teachers_ as its title, or render nothing as a Header
 
 Easy huh? 🧙‍♂️
 
