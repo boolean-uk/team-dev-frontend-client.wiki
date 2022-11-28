@@ -8,7 +8,7 @@
 This component requires props, listed below:
 ```jsx
 <StudentsList
-      user={looggedInUser}
+      user={loggedInUser}
       renderAddBtn={Boolean}
       renderInfo={false/'fullInfo'/ 'simpleInfo'}
       renderAllbtn={Boolean}
