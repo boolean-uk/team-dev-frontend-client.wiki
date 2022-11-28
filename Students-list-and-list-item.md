@@ -13,8 +13,8 @@ students={students}
       cohortId={parseInt(urlParams.id)} (const urlParams = useParams())
       renderAddBtn={Boolean}
       asStudent={Boolean}
-renderInfo={'full'}
-renderAllbtn={Boolean}
+      renderInfo={'full'}
+      renderAllbtn={Boolean}
     />
 
 if asStudent === true <h1>My cohort</h1>  else  <h1>Students</h1>
