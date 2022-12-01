@@ -19,4 +19,4 @@ if user is a student <h1> My cohort </h1>  else  <h1> Students </h1> this handle
 if renderAddBtn === true will render teacher nav with add button and more button else null.
 if renderInfo=== false, nothing to render, if renderInfo === 'fullInfo' displayed cohort name, id, start date and end date, else info without dates.
 
-if renderAllbtn === true, render button for all studens, else null
+if renderAllBtn === true, render button for all studens, else null
