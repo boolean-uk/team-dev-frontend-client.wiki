@@ -11,7 +11,7 @@ This component requires props, listed below:
       user={loggedInUser}
       renderAddBtn={Boolean}
       renderInfo={false/'fullInfo'/ 'simpleInfo'}
-      renderAllBtn={Boolean}
+      
     />
 
 if user is a student <h1> My cohort </h1>  else  <h1> Students </h1> this handled in the component depending on the logged in user.
