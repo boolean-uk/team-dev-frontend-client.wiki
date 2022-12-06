@@ -1,4 +1,4 @@
-# The team Cohort page have been using the Api from [DiceBear](https://avatars.dicebear.com)
+# The team Cohort page have been using the Api from [DiceBear](https://avatars.dicebear.com)(no longer needed, own component made)
 It returns us the svg of the given name and surname.
 _Easy to use_
 
